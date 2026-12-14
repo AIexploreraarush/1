@@ -1,0 +1,6 @@
+{
+  "name": "StreamPress — YouTube MP4 & MP3 Compressor",
+  "description": "Paste a YouTube video link, choose MP4 video or MP3 audio versions, compress media on demand, and download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
